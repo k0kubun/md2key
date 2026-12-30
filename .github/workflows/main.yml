@@ -9,7 +9,6 @@ jobs:
 
       matrix:
         os:
-         - macos-14
          - macos-15
 
         ruby-version:
