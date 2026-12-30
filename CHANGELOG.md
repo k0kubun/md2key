@@ -1,3 +1,8 @@
+# v0.10.3
+
+- Fix command injection via the language of a fenced code block
+- Use `YAML.safe_load` to load `.md2key`, which was unsafe on Ruby 3.0 or older
+
 # v0.10.2
 
 - Bump required Ruby version to 2.6
