@@ -16,7 +16,8 @@ module Md2key
 
       def load_if_available(path)
         if File.exist?(path)
-          YAML.load(File.read(path))
+          # ./.md2key may come from an untrusted repository. YAML.load is unsafe on Ruby 3.0 or older.
+          YAML.safe_load(File.read(path), permitted_classes: [Symbol])
         else
           {}
         end
